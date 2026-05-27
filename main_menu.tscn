@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bftn3umej2pjo"]
+
+[ext_resource type="Script" uid="uid://dtv8tihmna0xn" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="Control" unique_id=1594967294]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_06t4h")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1761196401]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 648.0
+color = Color(0.7795036, 0.7416798, 0.88829273, 1)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=982246958]
+layout_mode = 0
+offset_top = 230.0
+offset_right = 1149.0
+offset_bottom = 333.0
+theme_override_colors/font_color = Color(0.6534313, 0.33320743, 0.8758684, 1)
+theme_override_font_sizes/font_size = 75
+text = "Sprinkle le Cupcakes"
+horizontal_alignment = 1
+
+[node name="WelcomeLabel" type="Label" parent="." unique_id=2119457344]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 340.0
+offset_right = 1151.0
+offset_bottom = 395.0
+theme_override_font_sizes/font_size = 40
+text = "Click Start to begin"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="." unique_id=1086272344]
+layout_mode = 0
+offset_left = 444.0
+offset_top = 407.0
+offset_right = 697.0
+offset_bottom = 478.0
+theme_override_colors/font_color = Color(0.92036414, 0.5159818, 0.82354885, 1)
+theme_override_colors/font_hover_color = Color(1, 0.35763314, 0.99153453, 1)
+theme_override_colors/font_outline_color = Color(1, 0.73746157, 0.86294055, 1)
+theme_override_font_sizes/font_size = 45
+text = "Start Game
+"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
